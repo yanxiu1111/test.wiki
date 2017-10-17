@@ -13,31 +13,33 @@ medium pattern for speed
 ![](screenshot.png)
 
 ## Features
-* More quick
+- * More quick
 
-Three patterns for speed. User can modify the configuration(/lib/config.py) file to speed-up.
-* CDN support
+- Three patterns for speed. User can modify the configuration(/lib/config.py) file to speed-up.
+- * CDN support
 
-Determines whether the subdomain  uses CDN storage by searching list of CDN severs.
-* RFC CIDR
+- Determines whether the subdomain  uses CDN storage by searching list of CDN severs.
+- * RFC CIDR
 
-Sorting ip and report CIDR(example 1.1.1.1/24)
-* Multi-level subdomain support
+- Sorting ip and report CIDR(example 1.1.1.1/24)
+- * Multi-level subdomain support
 
-Discover more subdomains,example:admin.test.xx.com
-* Big dict support
+- Discover more subdomains,example:admin.test.xx.com
+- * Big dict support
 
-Million of subs support
-* Less resource consumption
+- Million of subs support
+- * Less resource consumption
 
 1 CPU/1GB Memory/1Mbps bandwidth
 
 ## Getting started
 
 ```
-sudo apt install git
-git clone https://github.com/yanxiu0614/subdomain3.git
-pip install -r requirement.txt
+- sudo apt install git
+
+- git clone https://github.com/yanxiu0614/subdomain3.git
+
+- pip install -r requirement.txt
 ```
 ## Usage
 
@@ -50,11 +52,11 @@ Short Form    | Long Form     | Description
 
 ## change log:
 
-2017-10-11:Rebuild part of the code; api support; result is more readable；update cdn-severs；faster
+- 2017-10-11:Rebuild part of the code; api support; result is more readable；update cdn-severs；faster
 
-2017-6-17: delete universal parse opthon(-p t/f);add a file of config;optimze strategy for universal parse
+- 2017-6-17: delete universal parse opthon(-p t/f);add a file of config;optimze strategy for universal parse
 
-2017-5-2: add a module(validate the domain),please modify "result_name" in the validate_domain.py if you will use it;fix universal bug;update cdn-servers,etc
+- 2017-5-2: add a module(validate the domain),please modify "result_name" in the validate_domain.py if you will use it;fix universal bug;update cdn-servers,etc
 
 - 2017-4-21: optimze strategy for generating subname，improve the speed
 

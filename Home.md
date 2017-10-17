@@ -50,6 +50,12 @@ Short Form    | Long Form     | Description
 -l            | --level       | example: 2:baidu.com; 3:world.baidu.com;
 -f            | --file        | The list of target domain
 
+## Thanks:
+
+- <a href="https://github.com/smarttang" target="_blank">smarttang(Tangyucong)</a>
+- <a href="https://security.yirendai.com/" target="_blank">Yirendai security department</a>
+
+
 ## Changelog:
 
 - 2017-10-11:Rebuild part of the code; api support; result is more readable；update cdn-severs；faster
@@ -70,10 +76,6 @@ Short Form    | Long Form     | Description
 
 - 2017-2-24: mac support
 
-## Thanks:
-
-- <a href="https://github.com/smarttang" target="_blank">smarttang(Tangyucong)</a>
-- <a href="https://security.yirendai.com/" target="_blank">^Yirendai security department</a>
 
 
 

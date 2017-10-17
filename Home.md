@@ -67,3 +67,5 @@ Short Form    | Long Form     | Description
 2017-2-26: multilevel domain support(no upper limit);big dict support;take up about a third to a quarter as much memory; faster
 
 2017-2-24: mac support
+
+&copy;<a href="https://github.com/sixtant" target="_blank">Sixtant Security Lab</a> 2016-2017

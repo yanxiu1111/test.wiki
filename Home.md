@@ -2,9 +2,9 @@
 
 ![version](https://img.shields.io/badge/version-2.0-green.svg) ![stars](https://img.shields.io/github/stars/yanxiu0614/subdomain3.svg) ![forks](https://img.shields.io/github/forks/yanxiu0614/subdomain3.svg)  ![language](https://img.shields.io/badge/language-python2%2B-green.svg) ![language](https://img.shields.io/badge/language-python3%2B-green.svg)
 
-**README.md in [Chinese 中文](https://github.com/We5ter/Scanners-Box/blob/master/README_CN.md)**
+**README.md in [Chinese 中文](https://github.com/yanxiu0614/subdomain3/blob/master/README_ZH.md)**
 
-## Project Description
+## Description
 Subdomain3 is a new generation of tool , It helps penetration testers to discover more information  in a shorter time than other tools.The  information includes subdomains, IP, CDN, and so on. Please enjoy it.
 
 ## Screenshot
@@ -15,22 +15,22 @@ medium pattern for speed
 ## Features
 * More quick
 
--- Three patterns for speed. User can modify the configuration(/lib/config.py) file to speed-up.
+Three patterns for speed. User can modify the configuration(/lib/config.py) file to speed-up.
 * CDN support
 
--- Determines whether the subdomain  uses CDN storage by searching list of CDN severs.
+Determines whether the subdomain  uses CDN storage by searching list of CDN severs.
 * RFC CIDR
 
--- Sorting ip and report CIDR(example 1.1.1.1/24)
+Sorting ip and report CIDR(example 1.1.1.1/24)
 * Multi-level subdomain support
 
-- Discover more subdomains,example:admin.test.xx.com
+Discover more subdomains,example:admin.test.xx.com
 * Big dict support
 
-- Million of subs support
+Million of subs support
 * Less resource consumption
 
-- 1 CPU/1GB Memory/1Mbps bandwidth
+1 CPU/1GB Memory/1Mbps bandwidth
 
 ## Getting started
 
@@ -50,7 +50,7 @@ Short Form    | Long Form     | Description
 -l            | --level       | example: 2:baidu.com; 3:world.baidu.com;
 -f            | --file        | The list of target domain
 
-## change log:
+## Changelog:
 
 - 2017-10-11:Rebuild part of the code; api support; result is more readable；update cdn-severs；faster
 

@@ -56,17 +56,17 @@ Short Form    | Long Form     | Description
 
 2017-5-2: add a module(validate the domain),please modify "result_name" in the validate_domain.py if you will use it;fix universal bug;update cdn-servers,etc
 
-2017-4-21: optimze strategy for generating subname，improve the speed
+- 2017-4-21: optimze strategy for generating subname，improve the speed
 
-2017-3-23: add universal parse opthon(-p t/f)
+- 2017-3-23: add universal parse opthon(-p t/f)
 
-2017-3-17: big dict support(for example: two million)
+- 2017-3-17: big dict support(for example: two million)
 
-2017-3-10: read several domains from file support(-f domains) support;update cdn-servers
+- 2017-3-10: read several domains from file support(-f domains) support;update cdn-servers
 
-2017-2-26: multilevel domain support(no upper limit);big dict support;take up about a third to a quarter as much memory; faster
+- 2017-2-26: multilevel domain support(no upper limit);big dict support;take up about a third to a quarter as much memory; faster
 
-2017-2-24: mac support
+- 2017-2-24: mac support
 
 
 &copy;<a href="https://github.com/sixtant" target="_blank">Sixtant Security Lab</a> 2016-2017

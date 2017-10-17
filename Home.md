@@ -1,11 +1,8 @@
 # Subdomain3
 
-![version](https://img.shields.io/badge/version-2.0-green.svg) 
-![stars](https://img.shields.io/github/stars/yanxiu0614/subdomain3.svg) 
-![forks](https://img.shields.io/github/forks/yanxiu0614/subdomain3.svg)  
-![language](https://img.shields.io/badge/language-python2%2B-green.svg) ![language](https://img.shields.io/badge/language-python3%2B-green.svg)
+![version](https://img.shields.io/badge/version-2.0-green.svg) ![stars](https://img.shields.io/github/stars/yanxiu0614/subdomain3.svg) ![forks](https://img.shields.io/github/forks/yanxiu0614/subdomain3.svg)  ![language](https://img.shields.io/badge/language-python2%2B-green.svg) ![language](https://img.shields.io/badge/language-python3%2B-green.svg)
 
-**README.md in [Chinese 中文](https://github.com/yanxiu0614/subdomain3/blob/master/README_ZH.md)**
+**README.md in [English](https://github.com/yanxiu0614/subdomain3/blob/master/README.md)**
 
 ## 描述
 Subdomain3是新一代子域名爆破工具,它帮助渗透测试者相比与其他工具更快发现更多的信息,这些信息包括子域名,IP,CDN信息等,开始使用它吧!

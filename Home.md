@@ -13,33 +13,33 @@ medium pattern for speed
 ![](screenshot.png)
 
 ## Features
-- * More quick
+* More quick
 
-- Three patterns for speed. User can modify the configuration(/lib/config.py) file to speed-up.
-- * CDN support
+Three patterns for speed. User can modify the configuration(/lib/config.py) file to speed-up.
+* CDN support
 
-- Determines whether the subdomain  uses CDN storage by searching list of CDN severs.
-- * RFC CIDR
+Determines whether the subdomain  uses CDN storage by searching list of CDN severs.
+* RFC CIDR
 
-- Sorting ip and report CIDR(example 1.1.1.1/24)
-- * Multi-level subdomain support
+Sorting ip and report CIDR(example 1.1.1.1/24)
+* Multi-level subdomain support
 
-- Discover more subdomains,example:admin.test.xx.com
-- * Big dict support
+Discover more subdomains,example:admin.test.xx.com
+* Big dict support
 
-- Million of subs support
-- * Less resource consumption
+Million of subs support
+* Less resource consumption
 
 1 CPU/1GB Memory/1Mbps bandwidth
 
 ## Getting started
 
 ```
-- sudo apt install git
+sudo apt install git
 
-- git clone https://github.com/yanxiu0614/subdomain3.git
+git clone https://github.com/yanxiu0614/subdomain3.git
 
-- pip install -r requirement.txt
+pip install -r requirement.txt
 ```
 ## Usage
 

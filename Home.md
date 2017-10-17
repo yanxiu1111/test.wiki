@@ -72,8 +72,8 @@ Short Form    | Long Form     | Description
 
 ## Thanks:
 
-<a href="https://github.com/smarttang" target="_blank">smarttang(Tangyucong)</a>
-<a href="https://security.yirendai.com/" target="_blank">^Yirendai security department</a>
+- <a href="https://github.com/smarttang" target="_blank">smarttang(Tangyucong)</a>
+- <a href="https://security.yirendai.com/" target="_blank">^Yirendai security department</a>
 
 
 
